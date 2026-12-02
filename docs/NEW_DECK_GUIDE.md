@@ -28,5 +28,5 @@ Die Liste wird nach `metadata.created` absteigend sortiert – die neueste Präs
 ## Regeln für jede neue Präsentation
 1. **Eigener Stil**: eigene Farbpalette/Schrift/Master (Beispiel Richelieu: Burgund `#2A0A12`/`#5A1426`, Gold `#C9A227`, Creme `#F6EFE3`, Cambria + Calibri). Nicht den Stil einer früheren Präsentation kopieren.
 2. 30 Folien in einfachem Deutsch (B1), Bilder gemeinfrei/CC0 mit Quellenangabe, Videos ≤ 3 Min., Deutsch/Englisch/ohne Sprache, `embeddable=true` (per YouTube Data API prüfen).
-3. Quiz: `quiz.json` (richtige Antwort immer an erster Stelle), je 3 Fragen nach 3–4 Folien + Abschlusstest (Zufallsreihenfolge, Ergebnis in %).
+3. Quiz: `quiz.json` (richtige Antwort immer an erster Stelle, pro Frage `s` = Foliennummer der Antwort), je 3 Fragen nach 3–4 Folien + Abschlusstest (Zufallsreihenfolge, Ergebnis in %). Antworten tragen die Buchstaben A–D; im Abschlusstest zeigt das Deck nach einer falschen Antwort die Folie mit der richtigen Antwort und einen „Weiter“-Button (macht `tools/common/quiz.cjs` automatisch).
 4. Prüfen: `npm run build`, dann `/topics` öffnen – neue Präsentation steht oben, Quiz-Ablauf (grün/rot, 2 s, Weiterleitung) testen.

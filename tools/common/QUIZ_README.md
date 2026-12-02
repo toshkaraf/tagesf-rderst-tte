@@ -12,3 +12,6 @@ Reusable multiple-choice quiz for the WebView decks (`tools/common/quiz.cjs`).
 Same quiz.json. Per question: 1 visible slide + 4 hidden feedback slides; answer buttons are invisible click layers that jump to the feedback slide (green = correct, red = chosen wrong + green correct), which auto-advances after 2 s (`advTm`) to the next visible slide and plays a success/error sound (autoplay audio, injected into the slide XML).
 Limits (no macros in plain .pptx): fixed question order in the final test (shuffled once at build time), and no automatic percentage – the last slide has a "correct answers → %" table instead.
 Not verified in real PowerPoint / Google Slides (only structure + LibreOffice render): autoplay sound and auto-advance are standard OOXML but untested there; Google Slides does not support auto-advance per slide or embedded sound on import.
+
+## Review slide after a wrong answer (final test)
+Optional `s` (slide number) per question in `quiz.json`. In the final test a wrong answer first shows red/green for 1.5 s, then the deck slide `s` with a bottom bar "Richtig: … – Weiter ▶"; the button returns to the test and continues with the next question. Correct answers still advance after 2 s. `Q.inject` tags the slide's first section with `data-n`. Leaving the review slide with the nav buttons hides the bar.

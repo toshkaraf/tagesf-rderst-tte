@@ -11,7 +11,8 @@
       "Etwa 15 Millionen",
       "Etwa 150 000",
       "Etwa 50 Millionen"
-     ]
+     ],
+     "s": 2
     },
     {
      "q": "Welche Rohstoffe liefern die Bergwerke von Falun und Bergslagen?",
@@ -20,7 +21,8 @@
       "Gold und Silber",
       "Kohle und Öl",
       "Salz und Zinn"
-     ]
+     ],
+     "s": 3
     },
     {
      "q": "Welcher Spruch zeigt die Angst der Deutschen vor den Schweden?",
@@ -29,7 +31,8 @@
       "„Wer zuletzt lacht, lacht am besten.“",
       "„Ein Mann, ein Wort.“",
       "„Ende gut, alles gut.“"
-     ]
+     ],
+     "s": 2
     }
    ]
   },
@@ -43,7 +46,8 @@
       "Nur Geld",
       "Ein Schloss",
       "Einen Dienstwagen"
-     ]
+     ],
+     "s": 4
     },
     {
      "q": "Wer besiegt 1709 bei Poltawa das Heer von Karl XII.?",
@@ -52,7 +56,8 @@
       "Napoleon",
       "Gustav Adolf",
       "Friedrich der Große"
-     ]
+     ],
+     "s": 5
     },
     {
      "q": "Gegen wen führt Schweden 1814 seinen letzten Krieg?",
@@ -61,7 +66,8 @@
       "Gegen Russland",
       "Gegen Dänemark",
       "Gegen Frankreich"
-     ]
+     ],
+     "s": 6
     }
    ]
   },
@@ -75,7 +81,8 @@
       "Das Steuergesetz",
       "Das Schulgesetz",
       "Das Wahlgesetz"
-     ]
+     ],
+     "s": 7
     },
     {
      "q": "Was passiert beim Hausverhör im Winter?",
@@ -84,7 +91,8 @@
       "Alle zahlen Steuern.",
       "Alle werden Soldaten.",
       "Alle ziehen um."
-     ]
+     ],
+     "s": 8
     },
     {
      "q": "Was geschieht, wenn jemand die Prüfung nicht besteht?",
@@ -93,7 +101,8 @@
       "Er muss ins Gefängnis.",
       "Er verliert sein Haus.",
       "Er bekommt eine Medaille."
-     ]
+     ],
+     "s": 9
     }
    ]
   },
@@ -107,7 +116,8 @@
       "Für den Kauf eines Pferdes",
       "Für eine Reise nach Rom",
       "Für die Jagd"
-     ]
+     ],
+     "s": 10
     },
     {
      "q": "Seit wann zählt Schweden seine Einwohner genau?",
@@ -116,7 +126,8 @@
       "Seit 1349",
       "Seit 1949",
       "Seit 1049"
-     ]
+     ],
+     "s": 11
     },
     {
      "q": "Was bedeutet das Öffentlichkeitsprinzip von 1766?",
@@ -125,7 +136,8 @@
       "Alle Zeitungen sind verboten.",
       "Der König liest alle Briefe.",
       "Nur Beamte kennen die Steuern."
-     ]
+     ],
+     "s": 12
     }
    ]
   },
@@ -139,7 +151,8 @@
       "Zwischen 1600 und 1700",
       "Nach 1990",
       "Im Mittelalter"
-     ]
+     ],
+     "s": 13
     },
     {
      "q": "Was verkauft Schweden in den Weltkriegen an beide Seiten?",
@@ -148,7 +161,8 @@
       "Schiffe und Pferde",
       "Gold und Weizen",
       "Autos und Computer"
-     ]
+     ],
+     "s": 14
     },
     {
      "q": "Was bedeutet das Motto „Esse, non videri“ der Wallenbergs?",
@@ -157,7 +171,8 @@
       "Alles oder nichts",
       "Wissen ist Macht",
       "Ehre dem Fleiß"
-     ]
+     ],
+     "s": 15
     }
    ]
   },
@@ -171,7 +186,8 @@
       "Dem König",
       "Dem Staat",
       "Den Arbeitern"
-     ]
+     ],
+     "s": 16
     },
     {
      "q": "Wer schließt 1938 den Pakt von Saltsjöbaden?",
@@ -180,7 +196,8 @@
       "Schweden und Norwegen",
       "Pastoren und Bauern",
       "Soldaten und Offiziere"
-     ]
+     ],
+     "s": 17
     },
     {
      "q": "Was heißt „Folkhemmet“?",
@@ -189,7 +206,8 @@
       "Das Rathaus",
       "Die Kirche",
       "Die Armee"
-     ]
+     ],
+     "s": 18
     }
    ]
   },
@@ -203,7 +221,8 @@
       "Der König entscheidet allein.",
       "Sie stimmen mit einer knappen Mehrheit ab.",
       "Der Pastor liest das Urteil."
-     ]
+     ],
+     "s": 19
     },
     {
      "q": "Was bedeutet „Lagom“?",
@@ -212,7 +231,8 @@
       "Sehr schnell",
       "Immer mehr",
       "Ganz allein"
-     ]
+     ],
+     "s": 20
     },
     {
      "q": "Was wollen die Sozialdemokraten 1972 erreichen?",
@@ -221,7 +241,8 @@
       "Familien sollen zusammenwohnen.",
       "Alle sollen Bauern werden.",
       "Alle Firmen gehören dem Staat."
-     ]
+     ],
+     "s": 22
     }
    ]
   },
@@ -235,7 +256,8 @@
       "Eine Wand bauen",
       "Ein Haus kaufen",
       "Zum Thing gehen"
-     ]
+     ],
+     "s": 24
     },
     {
      "q": "Was ist „utfrysning“?",
@@ -244,7 +266,8 @@
       "Man wird laut beschimpft.",
       "Man bekommt einen Preis.",
       "Man wird befördert."
-     ]
+     ],
+     "s": 25
     },
     {
      "q": "Wie viele Menschen werden 1935 bis 1975 in Schweden sterilisiert?",
@@ -253,7 +276,8 @@
       "Rund 630",
       "Rund 6 Millionen",
       "Rund 6300"
-     ]
+     ],
+     "s": 26
     }
    ]
   },
@@ -267,7 +291,8 @@
       "Der König",
       "Ein General",
       "Ein Pastor"
-     ]
+     ],
+     "s": 27
     },
     {
      "q": "Welchen Betrag erhalten die Betroffenen später?",
@@ -276,7 +301,8 @@
       "1 000 Kronen",
       "10 Millionen Kronen",
       "Nichts"
-     ]
+     ],
+     "s": 27
     },
     {
      "q": "Wann tritt Schweden der NATO bei?",
@@ -285,7 +311,8 @@
       "Im Mai 1814",
       "Im Juni 1949",
       "Im Januar 2000"
-     ]
+     ],
+     "s": 29
     }
    ]
   }

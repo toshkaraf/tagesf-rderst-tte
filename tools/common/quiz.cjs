@@ -18,6 +18,7 @@ exports.css = (t) => {
 .qb.ok{background:${t.ok};border-color:${t.ok};color:#fff}
 .qb.bad{background:${t.bad};border-color:${t.bad};color:#fff}
 .qb:disabled{cursor:default}
+.ql{display:inline-block;min-width:34px;font-weight:800;color:${t.accent}}.qb.ok .ql,.qb.bad .ql{color:#fff}
 .qres{position:absolute;left:0;right:0;top:90px;text-align:center}
 .qres .big{font:700 110px Cambria,Georgia,serif;color:${t.accent}}
 .qres p{font-size:26px;margin-top:6px}
@@ -32,7 +33,7 @@ function qsection(q, i, n, label) {
   const pos = i % 4;
   const order = q.a.map((_, k) => k).filter((k) => k !== 0);
   order.splice(pos, 0, 0);
-  return `<section class="s quiz" data-correct="${order.indexOf(0)}"><div class="qh">${esc(label)} · FRAGE ${i + 1} / ${n}</div><h2 class="qq">${esc(q.q)}</h2><div class="qa">${order.map((k) => `<button class="qb" data-k="${k}">${esc(q.a[k])}</button>`).join('')}</div></section>`;
+  return `<section class="s quiz" data-correct="${order.indexOf(0)}"><div class="qh">${esc(label)} · FRAGE ${i + 1} / ${n}</div><h2 class="qq">${esc(q.q)}</h2><div class="qa">${order.map((k, p) => `<button class="qb" data-k="${k}"><span class="ql">${'ABCD'[p]}</span>${esc(q.a[k])}</button>`).join('')}</div></section>`;
 }
 exports.inject = (out, ends, quiz, theme) => {
   const byAfter = {};
@@ -69,7 +70,7 @@ function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()
 function start(){if(!Q)Q=JSON.parse(document.getElementById('fdata').textContent);order=shuffle(Q.map(function(_,k){return k}));i=0;score=0;document.getElementById('fr').style.display='none';['fq','fa'].forEach(function(id){document.getElementById(id).style.display=''});render()}
 function render(){var q=Q[order[i]],opts=shuffle(q.a.map(function(t,k){return{t:t,ok:k===0}})),fa=document.getElementById('fa');
 document.getElementById('fh').textContent='ABSCHLUSSTEST · FRAGE '+(i+1)+' / '+Q.length;document.getElementById('fq').textContent=q.q;fa.innerHTML='';
-opts.forEach(function(o){var b=document.createElement('button');b.className='qb';b.textContent=o.t;b.setAttribute('data-ok',o.ok?'1':'0');b.onclick=function(){pickF(b)};fa.appendChild(b)})}
+opts.forEach(function(o,p){var b=document.createElement('button');b.className='qb';b.innerHTML='<span class="ql">'+'ABCD'.charAt(p)+'</span>';b.appendChild(document.createTextNode(o.t));b.setAttribute('data-ok',o.ok?'1':'0');b.onclick=function(){pickF(b)};fa.appendChild(b)})}
 function pickF(b){var btns=[].slice.call(document.querySelectorAll('#fa .qb')),right=btns.filter(function(x){return x.getAttribute('data-ok')==='1'})[0];if(btns[0].disabled)return;
 mark(btns,b,right);var ok=b===right;snd(ok);if(ok)score++;clr();T=setTimeout(function(){T=null;if(D.cur()!==D.n()-1)return;i++;if(i<Q.length)render();else result()},2000)}
 function result(){var p=Math.round(score*100/Q.length),r=document.getElementById('fr');['fq','fa'].forEach(function(id){document.getElementById(id).style.display='none'});document.getElementById('fh').textContent='ABSCHLUSSTEST · ERGEBNIS';

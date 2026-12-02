@@ -24,7 +24,7 @@ exports.addQuestions = (pres, startNo, questions, o) => {
         if (fb) { if (ai === 0) { fill = COL.ok; line = COL.ok; } else if (k === fb.k) { fill = COL.bad; line = COL.bad; } }
         const opts = { x: pos[k][0], y: pos[k][1], w: 4.3, h: 1.0, rectRadius: 0.12, fill: { color: fill }, line: { color: line, width: 2 }, objectName: 'Antwort ' + (k + 1) };
         s.addShape(pres.ShapeType.roundRect, opts);
-        s.addText(q.a[ai], { x: pos[k][0] + 0.15, y: pos[k][1], w: 4.0, h: 1.0, fontSize: 16, bold: true, color: 'FFFFFF', valign: 'middle', margin: 0, isTextBox: true, fit: 'shrink' });
+        s.addText('ABCD'[k] + '   ' + q.a[ai], { x: pos[k][0] + 0.15, y: pos[k][1], w: 4.0, h: 1.0, fontSize: 16, bold: true, color: 'FFFFFF', valign: 'middle', margin: 0, isTextBox: true, fit: 'shrink' });
         // invisible click layer on top (a fully transparent FILLED shape is still clickable; text boxes with links would be underlined)
         if (!fb) s.addShape(pres.ShapeType.roundRect, { x: pos[k][0], y: pos[k][1], w: 4.3, h: 1.0, rectRadius: 0.12, fill: { color: 'FFFFFF', transparency: 100 }, line: { color: 'FFFFFF', transparency: 100, width: 0 }, hyperlink: { slide: base + 1 + k, tooltip: 'Antwort wählen' }, objectName: 'Klick ' + (k + 1) });
       });

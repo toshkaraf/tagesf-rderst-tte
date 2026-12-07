@@ -14,4 +14,7 @@ Limits (no macros in plain .pptx): fixed question order in the final test (shuff
 Not verified in real PowerPoint / Google Slides (only structure + LibreOffice render): autoplay sound and auto-advance are standard OOXML but untested there; Google Slides does not support auto-advance per slide or embedded sound on import.
 
 ## Review slide after a wrong answer (final test)
-Optional `s` (slide number) per question in `quiz.json`. In the final test a wrong answer first shows red/green for 1.5 s, then the deck slide `s` with a bottom bar "Richtig: … – Weiter ▶"; the button returns to the test and continues with the next question. Correct answers still advance after 2 s. `Q.inject` tags the slide's first section with `data-n`. Leaving the review slide with the nav buttons hides the bar.
+Optional `s` (slide number) per question in `quiz.json`. In the final test a wrong answer first shows red/green for 1.5 s, then a COPY of deck slide `s` is shown on top of the test (deck position unchanged) with a bottom bar "Richtig: … – Weiter ▶"; the button (or ▶ / Space) continues with the next question, ◀ is ignored. Correct answers still advance after 2 s. `Q.inject` tags the slide's first section with `data-n`. Other navigation (⏮, Quiz) closes the review.
+
+## Intro slide + Quiz button
+`quiz.json.title` -> `Q.inject` adds a title slide "Abschlussquiz zum Thema „<title>“" (button "Quiz starten ▶") before the final test. The deck bar may contain `<button id="qz">Quiz</button>` (bottom-left corner); the module wires it to that slide.

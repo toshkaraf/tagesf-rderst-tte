@@ -94,7 +94,7 @@ ${Q.css(QTHEME)}
 <div id="stage">
 ${Q.inject(out, ends, QUIZ, QTHEME).join('\n')}
 </div>
-<div id="bar"><div class="corner"><button id="first" aria-label="Anfang">⏮</button><button id="fs" aria-label="Vollbild">⛶</button></div><button id="prev" class="nav" aria-label="Zurück">◀</button><span id="pos"></span><button id="next" class="nav" aria-label="Weiter">▶</button><a id="yta" target="_blank" rel="noopener">YouTube</a></div>
+<div id="bar"><div class="corner"><button id="first" aria-label="Anfang">⏮</button><button id="fs" aria-label="Vollbild">⛶</button><button id="qz" aria-label="Abschlussquiz" title="Abschlussquiz">Quiz</button></div><button id="prev" class="nav" aria-label="Zurück">◀</button><span id="pos"></span><button id="next" class="nav" aria-label="Weiter">▶</button><a id="yta" target="_blank" rel="noopener">YouTube</a></div>
 <script>
 (function(){
 var secs=[].slice.call(document.querySelectorAll('.s')),N=secs.length,cur=0,stage=document.getElementById('stage'),bar=document.getElementById('bar'),pos=document.getElementById('pos'),yta=document.getElementById('yta');

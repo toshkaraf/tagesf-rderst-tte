@@ -24,6 +24,11 @@ exports.css = (t) => {
 .qres p{font-size:26px;margin-top:6px}
 .qbar{margin:26px auto 0;width:560px;height:18px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}
 .qbar i{display:block;height:100%;background:${t.ok}}
+.s.qintro{background:${t.bg};color:${t.fg}}
+.qi{position:absolute;left:70px;top:130px;width:860px}.qi .k{font:700 16px/1 Calibri,Carlito,'Segoe UI',Roboto,Arial,sans-serif;letter-spacing:4px;color:${t.accent}}
+.qi h2{margin-top:22px;font:700 52px/1.12 Cambria,'Noto Serif',Georgia,serif}.qi p{margin-top:22px;font:22px/1.4 Calibri,Carlito,'Segoe UI',Roboto,Arial,sans-serif;opacity:.85}
+.qi .qb{display:inline-block;min-height:0;margin-top:36px;padding:14px 34px;font-size:24px}
+.rvslide{z-index:25}
 .rv{position:absolute;left:0;right:0;bottom:0;height:58px;display:none;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;background:${t.bg};color:${t.fg};border-top:3px solid ${t.accent};z-index:30;font:600 17px/1.25 Calibri,Carlito,'Segoe UI',Roboto,Arial,sans-serif}.rv span{flex:1}.rv b{color:${t.accent}}.rv .qb{min-height:0;padding:8px 22px;font-size:18px;white-space:nowrap}
 .qres .qb{display:inline-block;min-height:0;margin:30px 10px 0;padding:12px 26px;text-align:center}
 `;
@@ -53,6 +58,7 @@ exports.inject = (out, ends, quiz, theme) => {
     if (insertAt[i + 1]) res.push(...insertAt[i + 1]);
   });
   const all = quiz.groups.flatMap((g) => g.q);
+  res.push(`<section class="s qintro"><div class="qi"><div class="k">ABSCHLUSSQUIZ</div><h2>Abschlussquiz zum Thema „${esc(quiz.title || '')}“</h2><p>${all.length} Fragen · Antworten A–D<br>Nach einer falschen Antwort zeigt die Präsentation die passende Folie.</p><button class="qb" data-go="+1">Quiz starten ▶</button></div></section>`);
   res.push(`<section class="s final" data-total="${all.length}"><div class="qh" id="fh"></div><h2 class="qq" id="fq"></h2><div class="qa" id="fa"></div><div class="qres" id="fr" style="display:none"></div><script type="application/json" id="fdata">${JSON.stringify(all).replace(/</g, '\\u003c')}</script></section>`);
   res.push('<div class="rv" id="rv"><span id="rvt"></span><button class="qb" id="rvn">Weiter ▶</button></div>');
   return res;
@@ -69,7 +75,7 @@ function reset(sec){[].forEach.call(sec.querySelectorAll('.qb'),function(b){b.di
 document.addEventListener('click',function(e){var b=e.target.closest('.s.quiz .qb');if(!b||b.disabled)return;var sec=b.closest('.s.quiz'),btns=[].slice.call(sec.querySelectorAll('.qb')),right=btns[+sec.getAttribute('data-correct')];
 mark(btns,b,right);snd(b===right);clr();var at=D.cur();T=setTimeout(function(){T=null;if(D.cur()===at)D.show(at+1)},2000)});
 // final test
-var Q=null,order,i,score,fsec=document.querySelector('.s.final'),reviewing=null,resume=false,rv=document.getElementById('rv');
+var Q=null,order,i,score,fsec=document.querySelector('.s.final'),clone=null,rv=document.getElementById('rv'),stage=document.getElementById('stage');
 function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=a[k];a[k]=a[j];a[j]=t}return a}
 function start(){if(!Q)Q=JSON.parse(document.getElementById('fdata').textContent);order=shuffle(Q.map(function(_,k){return k}));i=0;score=0;document.getElementById('fr').style.display='none';['fq','fa'].forEach(function(id){document.getElementById(id).style.display=''});render()}
 function render(){var q=Q[order[i]],opts=shuffle(q.a.map(function(t,k){return{t:t,ok:k===0}})),fa=document.getElementById('fa');
@@ -80,12 +86,19 @@ mark(btns,b,right);var ok=b===right;snd(ok);if(ok)score++;clr();var q=Q[order[i]
 if(!ok&&q.s&&document.querySelector('.s[data-n="'+q.s+'"]')){T=setTimeout(function(){T=null;if(D.cur()===D.n()-1)review(q)},1500);return}
 T=setTimeout(function(){T=null;if(D.cur()!==D.n()-1)return;next()},2000)}
 function next(){i++;if(i<Q.length)render();else result()}
-// after a wrong answer: show the deck slide that contains the answer, with a "Weiter" bar
-function review(q){var tgt=document.querySelector('.s[data-n="'+q.s+'"]');reviewing=tgt;document.getElementById('rvt').innerHTML='Richtig: <b></b> – so steht es auf dieser Folie.';document.querySelector('#rvt b').textContent=q.a[0];rv.style.display='flex';D.show([].indexOf.call(document.querySelectorAll('.s'),tgt))}
-document.getElementById('rvn').onclick=function(){rv.style.display='none';reviewing=null;resume=true;D.show(D.n()-1)};
+// after a wrong answer: show a COPY of the deck slide that contains the answer on top of the test (the deck position does not change), with a "Weiter" bar
+function review(q){var tgt=document.querySelector('.s[data-n="'+q.s+'"]');if(!tgt){next();return}clone=tgt.cloneNode(true);clone.removeAttribute('data-n');[].forEach.call(clone.querySelectorAll('[data-go]'),function(e){e.removeAttribute('data-go')});clone.classList.add('on','rvslide');stage.appendChild(clone);document.getElementById('rvt').innerHTML='Richtig: <b></b> – so steht es auf dieser Folie.';document.querySelector('#rvt b').textContent=q.a[0];rv.style.display='flex'}
+function closeRv(){if(clone){clone.remove();clone=null}rv.style.display='none'}
+function cont(){if(!clone)return;closeRv();next()}
+document.getElementById('rvn').onclick=cont;
+// while the review slide is shown, the deck navigation means "Weiter" (forward) or is ignored (back)
+document.addEventListener('keydown',function(e){if(!clone)return;if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();e.stopImmediatePropagation();cont()}else if(['ArrowLeft','PageUp','Home','End'].indexOf(e.key)>=0){e.preventDefault();e.stopImmediatePropagation()}},true);
+document.addEventListener('click',function(e){if(!clone)return;if(e.target.closest('#next')){e.preventDefault();e.stopImmediatePropagation();cont()}else if(e.target.closest('#prev')){e.preventDefault();e.stopImmediatePropagation()}},true);
+stage.addEventListener('touchend',function(e){if(clone)e.stopImmediatePropagation()},true);
+var qz=document.getElementById('qz');if(qz)qz.onclick=function(){var el=document.querySelector('.s.qintro');if(el)D.show([].indexOf.call(document.querySelectorAll('.s'),el))};
 function result(){var p=Math.round(score*100/Q.length),r=document.getElementById('fr');['fq','fa'].forEach(function(id){document.getElementById(id).style.display='none'});document.getElementById('fh').textContent='ABSCHLUSSTEST · ERGEBNIS';
 r.style.display='block';r.innerHTML='<div class="big">'+p+' %</div><p>'+score+' von '+Q.length+' Fragen richtig</p><div class="qbar"><i style="width:'+p+'%"></i></div><button class="qb" id="again">Test wiederholen</button><button class="qb" id="home">Zur ersten Folie</button>';
 document.getElementById('again').onclick=start;document.getElementById('home').onclick=function(){D.show(0)}}
-window.__onShow=function(s){clr();if(s.classList.contains('quiz'))reset(s);else if(s.classList.contains('final')){if(resume){resume=false;next()}else start()}else if(s!==reviewing){rv.style.display='none';reviewing=null;resume=false}};
+window.__onShow=function(s){clr();closeRv();if(s.classList.contains('quiz'))reset(s);else if(s.classList.contains('final'))start()};
 })();
 `;

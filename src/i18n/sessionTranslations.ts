@@ -107,6 +107,32 @@ export const sessionTranslations: Record<string, Record<Language, SessionTransla
       }
     }
   },
+  'hitler-unknown-facts': {
+    de: {
+      title: 'Hitler: Fakten, die man selten hört',
+      description: 'Überraschende Fakten aus Hitlers Biographie – abgelehnter Kunststudent, jahrelang staatenlos, Diktator ohne Wahlmehrheit, Mythen über Vegetarismus und „Mann des Jahres“ – und was sie über den Weg an die Macht zeigen. Kritisch und sachlich. Präsentation in einfachem Deutsch (B1) mit Videos, 9 Mini-Quizzen mit je 3 Fragen und einem Abschlusstest mit Ergebnis in Prozent.',
+      category: 'Geschichte',
+      structure: {
+        greeting: 'Willkommen zur Sitzung: Hitler – Fakten, die man selten hört!',
+        mainContent: 'Dreißig Folien: der misslungene Anfang, Krieg und erste Schritte in die Politik, der Weg zur Macht, Privatleben und Mythen, Ende und Erinnerung',
+        interactive: 'Neun Mini-Quizze mit je drei Fragen und ein Abschlusstest mit 27 Fragen',
+        additional: 'Sieben kurze Videos (Deutsch und Englisch)',
+        closing: 'Abschlusstest mit Ergebnis in Prozent'
+      }
+    },
+    ru: {
+      title: 'Гитлер: малоизвестные факты и мифы',
+      description: 'Неожиданные факты биографии Гитлера — отвергнутый художник, «апатрид», диктатор без большинства на выборах, мифы о вегетарианстве и «человеке года» — и что они говорят о том, как демократия уступила власть. Критический, фактологический разбор. Презентация на немецком (B1), видео, 9 мини-викторин по 3 вопроса и итоговый тест с результатом в процентах.',
+      category: 'История',
+      structure: {
+        greeting: 'Добро пожаловать на занятие: Гитлер — факты, о которых редко говорят!',
+        mainContent: 'Тридцать слайдов: неудачное начало, война и первые шаги в политике, путь к власти, быт и мифы, конец и память',
+        interactive: 'Девять мини-викторин по три вопроса и итоговый тест на 27 вопросов',
+        additional: 'Семь коротких видео (немецкий и английский)',
+        closing: 'Итоговый тест с результатом в процентах'
+      }
+    }
+  },
   'sweden-social-engineering': {
     de: {
       title: 'Schweden: Kriegsmacht und Musterstaat',

@@ -30,6 +30,7 @@ import { linearInfantryTacticsSessionRU } from './linear-infantry-tactics-sessio
 import { richelieuDeckSessionRU } from './richelieu-deck-session'
 import { cincinnatusDeckSessionRU } from './cincinnatus-deck-session'
 import { swedenDeckSessionRU } from './sweden-deck-session'
+import { hitlerDeckSessionRU } from './hitler-deck-session'
 
 // Примеры занятий - здесь будут храниться все занятия
 const sessionsData: Session[] = [
@@ -1390,6 +1391,7 @@ const sessionsData: Session[] = [
   richelieuDeckSessionRU,
   cincinnatusDeckSessionRU,
   swedenDeckSessionRU,
+  hitlerDeckSessionRU,
   {
     id: 'seven-wonders',
     title: 'Семь чудес света: экономика мегапроектов',

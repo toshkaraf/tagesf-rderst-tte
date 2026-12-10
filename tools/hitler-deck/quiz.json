@@ -1,0 +1,320 @@
+{
+ "title": "Hitler: Fakten, die man selten hört",
+ "groups": [
+  {
+   "after": 3,
+   "q": [
+    {
+     "q": "Wie hieß Hitlers Vater zuerst?",
+     "a": [
+      "Schicklgruber",
+      "Hiedler",
+      "Braun",
+      "Hess"
+     ],
+     "s": 2
+    },
+    {
+     "q": "Was steht auf dem Mahnstein in Braunau?",
+     "a": [
+      "„Nie wieder Faschismus“",
+      "„Ruhe in Frieden“",
+      "„Hier wohnte ein Künstler“",
+      "„Eintritt verboten“"
+     ],
+     "s": 2
+    },
+    {
+     "q": "Wie verlief Hitlers Schulzeit in Linz?",
+     "a": [
+      "Er blieb sitzen und ging ohne Abschluss.",
+      "Er war der beste Schüler.",
+      "Er machte das Abitur.",
+      "Er wurde Klassensprecher."
+     ],
+     "s": 3
+    }
+   ]
+  },
+  {
+   "after": 6,
+   "q": [
+    {
+     "q": "Was passiert 1907 und 1908 an der Wiener Kunstakademie?",
+     "a": [
+      "Hitler wird abgelehnt.",
+      "Hitler wird Professor.",
+      "Hitler gewinnt einen Preis.",
+      "Hitler malt das Gebäude."
+     ],
+     "s": 4
+    },
+    {
+     "q": "Wo wohnt Hitler von 1910 bis 1913 in Wien?",
+     "a": [
+      "In einem Männerheim",
+      "In einem Schloss",
+      "In einer Villa",
+      "In einem Zug"
+     ],
+     "s": 5
+    },
+    {
+     "q": "In welcher Armee kämpft er 1914 freiwillig?",
+     "a": [
+      "Im bayerischen Heer",
+      "Im österreichischen Heer",
+      "Im französischen Heer",
+      "Im russischen Heer"
+     ],
+     "s": 6
+    }
+   ]
+  },
+  {
+   "after": 9,
+   "q": [
+    {
+     "q": "Welchen Rang erreicht Hitler im Ersten Weltkrieg?",
+     "a": [
+      "Gefreiter",
+      "General",
+      "Oberst",
+      "Leutnant"
+     ],
+     "s": 7
+    },
+    {
+     "q": "Wer schlug ihn wohl für das Eiserne Kreuz vor?",
+     "a": [
+      "Der jüdische Offizier Hugo Gutmann",
+      "Kaiser Wilhelm II.",
+      "Paul von Hindenburg",
+      "Sein Vater"
+     ],
+     "s": 8
+    },
+    {
+     "q": "Was passiert im Oktober 1918 in Pasewalk?",
+     "a": [
+      "Er liegt nach einem Gasangriff im Lazarett.",
+      "Er wird Kanzler.",
+      "Er heiratet.",
+      "Er flieht nach Wien."
+     ],
+     "s": 9
+    }
+   ]
+  },
+  {
+   "after": 12,
+   "q": [
+    {
+     "q": "Wie lautet Hitlers Mitgliedsnummer in der Deutschen Arbeiterpartei?",
+     "a": [
+      "555",
+      "7",
+      "1",
+      "1933"
+     ],
+     "s": 10
+    },
+    {
+     "q": "Wie lange sitzt Hitler nach dem Putsch in Haft?",
+     "a": [
+      "Etwa neun Monate",
+      "Etwa sechs Jahre",
+      "Etwa zwei Wochen",
+      "Etwa zwanzig Jahre"
+     ],
+     "s": 12
+    },
+    {
+     "q": "Was diktiert er in Landsberg?",
+     "a": [
+      "„Mein Kampf“",
+      "Das Grundgesetz",
+      "Ein Kochbuch",
+      "Eine Verfassung"
+     ],
+     "s": 12
+    }
+   ]
+  },
+  {
+   "after": 15,
+   "q": [
+    {
+     "q": "Wer gewinnt 1932 die Wahl zum Reichspräsidenten?",
+     "a": [
+      "Hindenburg",
+      "Hitler",
+      "Thälmann",
+      "Brüning"
+     ],
+     "s": 13
+    },
+    {
+     "q": "Was ist das beste freie Wahlergebnis der NSDAP?",
+     "a": [
+      "37,3 Prozent",
+      "51 Prozent",
+      "62 Prozent",
+      "90 Prozent"
+     ],
+     "s": 14
+    },
+    {
+     "q": "Wie lange ist Hitler staatenlos?",
+     "a": [
+      "Von 1925 bis 1932",
+      "Von 1900 bis 1905",
+      "Von 1933 bis 1945",
+      "Sein ganzes Leben"
+     ],
+     "s": 15
+    }
+   ]
+  },
+  {
+   "after": 18,
+   "q": [
+    {
+     "q": "Wie wird Hitler 1933 Reichskanzler?",
+     "a": [
+      "Er wird ernannt.",
+      "Er gewinnt eine Wahl.",
+      "Er erobert Berlin.",
+      "Er kauft das Amt."
+     ],
+     "s": 16
+    },
+    {
+     "q": "Was passiert nach 1933 mit seinen Steuerschulden?",
+     "a": [
+      "Sie werden erlassen.",
+      "Er zahlt alles sofort.",
+      "Sie werden verdoppelt.",
+      "Er verkauft sein Haus."
+     ],
+     "s": 17
+    },
+    {
+     "q": "Was bedeutet „Mann des Jahres“ bei TIME?",
+     "a": [
+      "Die Person, die die Welt am meisten bewegt",
+      "Der beste Mensch des Jahres",
+      "Der Sieger einer Wahl",
+      "Der größte Friedensstifter"
+     ],
+     "s": 18
+    }
+   ]
+  },
+  {
+   "after": 22,
+   "q": [
+    {
+     "q": "Wie isst Hitler später meistens?",
+     "a": [
+      "Vor allem vegetarisch",
+      "Nur Fleisch",
+      "Nur Fisch",
+      "Nur Süßigkeiten"
+     ],
+     "s": 19
+    },
+    {
+     "q": "Wer gibt ihm viele Medikamente und Spritzen?",
+     "a": [
+      "Sein Arzt Theodor Morell",
+      "Seine Köchin",
+      "Sein Fahrer",
+      "Hermann Göring"
+     ],
+     "s": 21
+    },
+    {
+     "q": "Wie heißt Hitlers Schäferhündin?",
+     "a": [
+      "Blondi",
+      "Bella",
+      "Lilli",
+      "Rex"
+     ],
+     "s": 22
+    }
+   ]
+  },
+  {
+   "after": 26,
+   "q": [
+    {
+     "q": "Wie heißt die von Hitler geplante Hauptstadt?",
+     "a": [
+      "Germania",
+      "Hitlerstadt",
+      "Berlinia",
+      "Neu-Wien"
+     ],
+     "s": 23
+    },
+    {
+     "q": "Welche Filme schenkt Goebbels Hitler 1937?",
+     "a": [
+      "Micky-Maus-Filme",
+      "Westernfilme",
+      "Stummfilme von Chaplin",
+      "Dokumentarfilme"
+     ],
+     "s": 24
+    },
+    {
+     "q": "Warum nennt ein Abgeordneter Hitler 1939 für den Friedensnobelpreis?",
+     "a": [
+      "Als Spott auf die Politik des Nachgebens",
+      "Weil Hitler Frieden wollte",
+      "Weil er gewonnen hatte",
+      "Weil er Schweden besuchte"
+     ],
+     "s": 25
+    }
+   ]
+  },
+  {
+   "after": 30,
+   "q": [
+    {
+     "q": "Was erscheint 2016 von „Mein Kampf“?",
+     "a": [
+      "Eine kritische, kommentierte Ausgabe",
+      "Ein Film",
+      "Ein Comic",
+      "Ein Hörspiel"
+     ],
+     "s": 28
+    },
+    {
+     "q": "Wie viele Juden ermorden die Nazis?",
+     "a": [
+      "Etwa sechs Millionen",
+      "Etwa sechstausend",
+      "Etwa sechzigtausend",
+      "Etwa sechshunderttausend"
+     ],
+     "s": 29
+    },
+    {
+     "q": "Wie beginnt das Grundgesetz von 1949?",
+     "a": [
+      "„Die Würde des Menschen ist unantastbar.“",
+      "„Der Staat ist alles.“",
+      "„Alle Macht dem Führer.“",
+      "„Jeder für sich.“"
+     ],
+     "s": 30
+    }
+   ]
+  }
+ ]
+}
